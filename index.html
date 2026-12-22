@@ -34,6 +34,7 @@ nav{left:50%;right:auto;transform:translateX(-50%);bottom:calc(env(safe-area-ins
 html{background:var(--bg);min-height:calc(100% + env(safe-area-inset-top))}body{min-height:100vh;min-height:100dvh}
 .hint{margin:36px 4px 20px;text-align:center;color:var(--mut)}.ghost{border:2px dashed var(--mut);border-radius:18px;padding:18px;margin-bottom:18px;opacity:.6}.ghost>small{margin:0 0 14px}.ghost .f{background:#c8694a99}.dash{width:48px;height:48px;border-radius:50%;border:2px dashed var(--mut);display:grid;place-items:center;flex:none}button.add{display:block;width:100%;margin:0 0 16px;background:#f3d5b5;color:#4a2f1f;border:0;font-weight:600}.ring.none{background:none!important;border:3px dashed #8a5a3c}.ring.none:before{display:none}
 .donut{width:170px;height:170px;border-radius:50%;margin:20px auto;display:grid;place-items:center}.donut span{width:112px;height:112px;border-radius:50%;background:var(--card);display:grid;place-content:center;text-align:center;font-size:24px}.donut small{margin:0;font-size:13px}.dot{width:14px;height:14px;border-radius:50%;flex:none}.track{height:10px;border-radius:5px;background:var(--empty);overflow:hidden;margin-top:8px}.track i{display:block;height:100%}
+.row:has([data-a="day"]){margin-bottom:28px}
 </style></head><body><main id="app"></main><nav id="nav"></nav><dialog id="dlg"></dialog>
 <script>
 const KEY='habits.v1',$=s=>document.querySelector(s);
