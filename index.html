@@ -94,6 +94,7 @@ details.dd{padding:0 14px;background:var(--card);margin-bottom:8px}.dd summary{g
 #fx .summer{margin:0;border-radius:50%;background:#f2c14e;box-shadow:0 0 8px 3px #f2c14e88;animation-name:glow;animation-timing-function:ease-in-out}
 @keyframes fall{from{transform:translate(0,0) rotate(0)}to{transform:translate(var(--x),58vh) rotate(300deg)}}@keyframes glow{0%,100%{opacity:0;transform:translate(0,0)}50%{opacity:.75;transform:translate(var(--x),-28px)}}
 @media(prefers-reduced-motion:reduce){#fx{display:none}}
+@media(max-width:600px){.hgreet{gap:12px}.hero .hgreet>div{justify-content:flex-end;padding-right:0;margin-right:-6px;margin-top:-4px;min-width:70px}.hero .hgreet h1{font-size:26px}}
 </style></head><body><div id="fx" aria-hidden="true"></div><main id="app"></main><nav id="nav"></nav><dialog id="dlg"></dialog>
 <script>
 const KEY='habits.v1',$=s=>document.querySelector(s);
